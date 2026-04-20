@@ -78,7 +78,6 @@ public class YatraAutomationScript {
 		}
 		
 		WebElement currentMonthDateElement=priceElemet.findElement(By.xpath(".//../.."));
-		System.out.println("==============="+currentMonthDateElement.getText()+"===========");
 		String result = currentMonthDateElement.getAttribute("aria-label")+"---- Price is Rs"+lowestPrice;
 		return result;
 	}
